@@ -5,7 +5,7 @@
             <plugin>
                 <groupId>io.github.selcukes</groupId>
                 <artifactId>selcukes-report-plugin</artifactId>
-                <version>0.0.1</version>
+                <version>LATEST</version>
                 <executions>
                     <execution>
                         <id>report</id>

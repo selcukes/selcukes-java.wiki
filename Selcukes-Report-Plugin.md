@@ -16,9 +16,8 @@
                     </execution>
                 </executions>
                 <configuration>
-                    <sourceJsonReportDirectory>${project.build.directory}/cucumber-reports</sourceJsonReportDirectory>
-                    <generatedHtmlReportDirectory>${project.build.directory}/selcukes-html-reports
-                    </generatedHtmlReportDirectory>
+                    <<inputDirectory>${project.build.directory}/cucumber-reports</inputDirectory>
+                    <outputDirectory>${project.build.directory}/selcukes-html-reports</outputDirectory>
                     <customParameters>
                         <Title>Selcukes Test</Title>
                         <URL>http://www.google.com</URL>

@@ -75,5 +75,5 @@ public class CucumberHooks {
 }
 
 ```
-The above Hooks class will take care of extent report integration
+The above Hooks class will take care of extent report integration <br/>
 **Note:** Use Selcukes Logger to attach custom info logs to extent report

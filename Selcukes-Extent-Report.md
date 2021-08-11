@@ -75,5 +75,15 @@ public class CucumberHooks {
 }
 
 ```
-The above Hooks class will take care of extent report integration <br/>
-**Note:** Use Selcukes Logger to attach custom info logs to extent report
+The above Hooks class will take care of extent report integration <br/> <br/>
+**Note:** Use Selcukes Logger to attach custom info logs to extent report <br/>
+
+If you are not using selcukes wedrivers in your project then add below depedecy to
+```xml
+<dependency>
+    <groupId>io.github.selcukes</groupId>
+    <artifactId>selcukes-commons</artifactId>
+    <version>LATEST<version>
+    <scope>provided</scope>
+</dependency>
+```

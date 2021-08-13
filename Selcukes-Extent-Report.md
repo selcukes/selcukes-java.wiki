@@ -21,6 +21,15 @@ extent.reporter.spark.start=true
 extent.reporter.spark.out=target/extent-reports/TestReport.html
 extent.reporter.spark.base64imagesrc=true
 ```
+* Add Selcukes Extent Report plugin to cucumber runner
+```java
+@CucumberOptions(tags = "@tag1", plugin = {
+        "io.github.selcukes.extent.report.SelcukesExtentAdapter:",
+        "html:target/cucumber-reports/cucumber.html", "json:target/cucumber-reports/cucumber.json"
+
+})
+```
+
 * Update Cucumber Hooks file as follows 
 ```java
 package io.github.selcukes.extent.report.steps;

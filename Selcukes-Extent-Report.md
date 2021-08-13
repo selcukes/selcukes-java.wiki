@@ -18,8 +18,10 @@
 * Create extent.properties file in src/test/resources
 ```xml
 extent.reporter.spark.start=true
-extent.reporter.spark.out=target/extent-reports/TestReport.html
-extent.reporter.spark.base64imagesrc=true
+extent.reporter.spark.out=target/extent-reports/Sample.html
+systeminfo.Author=Ramesh
+timestamp.report=false
+thumbnail.report=false
 ```
 * Add Selcukes Extent Report plugin to cucumber runner
 ```java

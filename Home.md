@@ -1,3 +1,4 @@
+* [Installation](https://github.com/selcukes/selcukes-java/blob/master/Installation/README.md)
 * [Webdriver Binaries](https://github.com/selcukes/selcukes-java/blob/master/webdriver-binaries/README.md)
 * [Commons](https://github.com/selcukes/selcukes-java/blob/master/selcukes-commons/README.md)
 * [Data Bind](https://github.com/selcukes/selcukes-java/blob/master/selcukes-databind/README.md)

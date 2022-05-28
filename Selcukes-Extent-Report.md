@@ -20,8 +20,8 @@
 extent.reporter.spark.start=true
 extent.reporter.spark.out=target/extent-reports/Sample.html
 systeminfo.Author=Ramesh
-timestamp.report=false
-thumbnail.report=false
+selcukes.reports.timestamp=true
+extent.reporter.spark.vieworder=dashboard,test,category,exception,author,device,log
 ```
 * Add Selcukes Extent Report plugin to cucumber runner
 ```java
@@ -56,32 +56,27 @@ public class CucumberHooks {
 
     @Before
     public void beforeTest(Scenario scenario) {
-        reporter = Reporter.getReport();
-        reporter.start() //Initialise Extent Report and start recording logRecord
-                .initSnapshot(driver); //Initialise Full page screenshot
+        
+        reporter.initSnapshot(driver); //Initialise Full page screenshot
         logger.info(() -> "Starting Scenario .." + scenario.getName());
-        reporter.attachAndRestart(); // Attach INFO logs and restart logRecord
+        
 
     }
 
     @BeforeStep
     public void beforeStep(Scenario scenario) {
-
         logger.info(() -> "Before Step");
-        reporter.attachAndRestart(); // Attach INFO logs and restart logRecord
     }
 
     @AfterStep
     public void afterStep(Scenario scenario) {
         logger.info(() -> "After Step");
         reporter.attachScreenshot(); //Attach Full page screenshot
-        reporter.attachAndRestart(); // Attach INFO logs and restart logRecord
     }
 
     @After
     public void afterTest(Scenario scenario) {
         logger.info(() -> "Completed Scenario .." + scenario.getName());
-        reporter.attachAndClear(); // Attach INFO logs and clear logRecord
     }
 }
 

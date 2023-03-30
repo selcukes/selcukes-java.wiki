@@ -26,7 +26,7 @@ extent.reporter.spark.vieworder=dashboard,test,category,exception,author,device,
 * Add Selcukes Extent Report plugin to cucumber runner
 ```java
 @CucumberOptions(tags = "@tag1", plugin = {
-        "io.github.selcukes.extent.report.SelcukesExtentAdapter:",
+        "io.github.selcukes.extent.report.SelcukesExtentAdapter",
         "html:target/cucumber-reports/cucumber.html", "json:target/cucumber-reports/cucumber.json"
 
 })

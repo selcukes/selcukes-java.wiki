@@ -2,13 +2,6 @@
 * Add following Maven dependencies to pom.xml
 ```xml
 <dependency>
-    <groupId>com.aventstack</groupId>
-    <artifactId>extentreports</artifactId>
-    <version>LATEST<version>
-    <scope>provided</scope>
-</dependency>
-
-<dependency>
     <groupId>io.github.selcukes</groupId>
     <artifactId>selcukes-extent-reports</artifactId>
     <version>LATEST<version>
